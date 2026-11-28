@@ -100,7 +100,7 @@ Git 2.38부터 `git rebase --update-refs`가 리베이스하면서 중간 브랜
 ## 그 밖의 2.4 소식
 
 - worktree가 무료가 되었습니다.
-- 내 토큰으로 Bitbucket Cloud의 풀 리퀘스트와 이슈를 봅니다.
+- 내 토큰으로 Bitbucket Cloud의 풀 리퀘스트를 봅니다.
 - 저장소 설정이나 훅이 프로그램을 실행하려 하면 쓰기 전에 묻고, 커밋과 푸시 전에 키와 비밀번호를 찾습니다.
 - 클론 직후 상태 읽기가 3~10배 빨라졌습니다. 이 이야기는 [따로 썼습니다](/posts/git-status-without-locks/).
 
