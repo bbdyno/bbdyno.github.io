@@ -11,4 +11,15 @@ redirect_from:
 
 {% include lang.html %}
 
+<script>
+  (function () {
+    var m = window.location.pathname.match(/^\/gesturehub(\/.*)?$/i);
+    if (m) {
+      window.location.replace(
+        'https://froloth.github.io/GestureHub' + (m[1] || '/') + window.location.search + window.location.hash
+      );
+    }
+  })();
+</script>
+
 <p class="lead">{{ site.data.locales[lang].not_found.statement }}</p>
